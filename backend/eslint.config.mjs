@@ -13,7 +13,7 @@ export default defineConfig(
   tseslint.configs.strict,
   tseslint.configs.stylistic,
   {
-    ignores: ["**/dist/", "**/__generated__/"],
+    ignores: ["**/.mastra/", "**/dist/", "**/__generated__/"],
   },
   {
     files: ["**/*.{ts,tsx}"],
